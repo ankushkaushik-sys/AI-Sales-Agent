@@ -1,0 +1,1201 @@
+business_type,team_size,requirement,company,converted
+Small business,14,basic scheduling,Business,0
+Other,12,pricing and implementation,Personal,0
+Enterprise,1080,enterprise security and SSO,Business,0
+Sales team,33,basic scheduling,Business,0
+Individual,3,enterprise security and SSO,Personal,0
+Individual,1,enterprise security and SSO,Personal,0
+Individual,2,basic scheduling,Personal,0
+Enterprise,928,meeting scheduling,Business,0
+Sales team,36,meeting scheduling,Business,0
+Sales team,55,pricing and implementation,Business,1
+Individual,3,enterprise security and SSO,Personal,0
+Other,26,team routing and CRM integration,Personal,0
+Enterprise,787,pricing and implementation,Business,1
+Small business,14,enterprise security and SSO,Business,1
+Small business,5,basic scheduling,Business,0
+Small business,2,enterprise security and SSO,Business,0
+Small business,4,meeting scheduling,Business,0
+Sales team,17,enterprise security and SSO,Business,0
+Sales team,43,basic scheduling,Business,1
+Small business,8,pricing and implementation,Business,0
+Sales team,33,team routing and CRM integration,Business,1
+Individual,1,team routing and CRM integration,Personal,1
+Small business,12,basic scheduling,Business,0
+Small business,5,team routing and CRM integration,Business,0
+Sales team,36,pricing and implementation,Business,1
+Enterprise,1203,enterprise security and SSO,Business,1
+Small business,5,team routing and CRM integration,Business,0
+Sales team,26,meeting scheduling,Business,1
+Sales team,79,meeting scheduling,Business,1
+Individual,3,meeting scheduling,Personal,0
+Sales team,71,team routing and CRM integration,Business,0
+Individual,1,enterprise security and SSO,Personal,0
+Individual,2,meeting scheduling,Personal,0
+Other,12,pricing and implementation,Personal,0
+Other,24,basic scheduling,Personal,1
+Enterprise,1038,basic scheduling,Business,0
+Small business,6,enterprise security and SSO,Business,0
+Individual,3,meeting scheduling,Personal,0
+Sales team,63,enterprise security and SSO,Business,1
+Sales team,10,enterprise security and SSO,Business,1
+Individual,3,basic scheduling,Personal,0
+Sales team,61,pricing and implementation,Business,1
+Individual,1,meeting scheduling,Personal,0
+Other,3,team routing and CRM integration,Personal,0
+Small business,12,pricing and implementation,Business,0
+Sales team,5,meeting scheduling,Business,1
+Small business,11,team routing and CRM integration,Business,0
+Sales team,42,enterprise security and SSO,Business,0
+Sales team,19,team routing and CRM integration,Business,0
+Small business,3,pricing and implementation,Business,0
+Other,29,enterprise security and SSO,Personal,1
+Enterprise,1236,pricing and implementation,Business,0
+Other,17,pricing and implementation,Personal,1
+Enterprise,842,team routing and CRM integration,Business,1
+Sales team,28,meeting scheduling,Business,0
+Other,12,enterprise security and SSO,Personal,1
+Individual,2,basic scheduling,Personal,0
+Small business,13,pricing and implementation,Business,1
+Individual,3,pricing and implementation,Personal,0
+Small business,9,team routing and CRM integration,Business,1
+Small business,13,meeting scheduling,Business,0
+Small business,10,meeting scheduling,Business,0
+Enterprise,1382,team routing and CRM integration,Business,1
+Small business,9,meeting scheduling,Business,1
+Small business,12,basic scheduling,Business,1
+Sales team,50,team routing and CRM integration,Business,0
+Individual,2,basic scheduling,Personal,1
+Enterprise,248,meeting scheduling,Business,1
+Individual,3,pricing and implementation,Personal,0
+Other,29,basic scheduling,Personal,0
+Enterprise,1009,enterprise security and SSO,Business,1
+Small business,13,pricing and implementation,Business,0
+Individual,1,basic scheduling,Personal,0
+Enterprise,427,meeting scheduling,Business,1
+Sales team,7,meeting scheduling,Business,0
+Sales team,24,enterprise security and SSO,Business,1
+Enterprise,576,meeting scheduling,Business,1
+Individual,1,team routing and CRM integration,Personal,0
+Small business,8,meeting scheduling,Business,1
+Individual,1,pricing and implementation,Personal,1
+Enterprise,1309,pricing and implementation,Business,1
+Sales team,13,basic scheduling,Business,0
+Small business,7,meeting scheduling,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,13,basic scheduling,Business,0
+Small business,7,basic scheduling,Business,0
+Sales team,6,enterprise security and SSO,Business,0
+Sales team,76,enterprise security and SSO,Business,0
+Enterprise,444,pricing and implementation,Business,0
+Sales team,68,meeting scheduling,Business,1
+Individual,1,basic scheduling,Personal,0
+Sales team,76,pricing and implementation,Business,0
+Enterprise,323,basic scheduling,Business,1
+Sales team,68,meeting scheduling,Business,1
+Enterprise,387,meeting scheduling,Business,1
+Sales team,42,enterprise security and SSO,Business,1
+Sales team,36,pricing and implementation,Business,0
+Small business,12,team routing and CRM integration,Business,0
+Individual,1,enterprise security and SSO,Personal,1
+Individual,1,meeting scheduling,Personal,0
+Individual,1,enterprise security and SSO,Personal,0
+Sales team,45,team routing and CRM integration,Business,1
+Small business,9,enterprise security and SSO,Business,0
+Sales team,15,meeting scheduling,Business,0
+Other,22,team routing and CRM integration,Personal,0
+Small business,4,basic scheduling,Business,0
+Small business,9,pricing and implementation,Business,1
+Enterprise,450,meeting scheduling,Business,1
+Small business,13,basic scheduling,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,7,basic scheduling,Business,0
+Individual,2,team routing and CRM integration,Personal,0
+Other,28,enterprise security and SSO,Personal,0
+Enterprise,722,pricing and implementation,Business,1
+Sales team,78,pricing and implementation,Business,1
+Enterprise,985,pricing and implementation,Business,1
+Enterprise,291,team routing and CRM integration,Business,1
+Small business,13,meeting scheduling,Business,0
+Enterprise,51,enterprise security and SSO,Business,0
+Sales team,37,meeting scheduling,Business,0
+Enterprise,638,pricing and implementation,Business,1
+Enterprise,165,basic scheduling,Business,0
+Small business,11,pricing and implementation,Business,0
+Individual,2,team routing and CRM integration,Personal,0
+Small business,8,pricing and implementation,Business,0
+Small business,3,basic scheduling,Business,0
+Enterprise,1239,basic scheduling,Business,1
+Enterprise,920,meeting scheduling,Business,0
+Individual,2,team routing and CRM integration,Personal,0
+Sales team,50,meeting scheduling,Business,0
+Small business,11,team routing and CRM integration,Business,1
+Small business,3,pricing and implementation,Business,0
+Individual,3,pricing and implementation,Personal,0
+Small business,3,enterprise security and SSO,Business,1
+Other,10,team routing and CRM integration,Personal,0
+Small business,8,team routing and CRM integration,Business,0
+Sales team,48,basic scheduling,Business,0
+Sales team,53,team routing and CRM integration,Business,0
+Small business,9,pricing and implementation,Business,0
+Other,11,meeting scheduling,Personal,0
+Other,29,meeting scheduling,Personal,0
+Small business,4,pricing and implementation,Business,0
+Sales team,10,pricing and implementation,Business,1
+Small business,10,pricing and implementation,Business,0
+Small business,7,team routing and CRM integration,Business,0
+Individual,1,meeting scheduling,Personal,0
+Sales team,36,pricing and implementation,Business,1
+Sales team,45,enterprise security and SSO,Business,0
+Individual,2,basic scheduling,Personal,0
+Small business,13,enterprise security and SSO,Business,0
+Other,8,enterprise security and SSO,Personal,0
+Small business,9,meeting scheduling,Business,0
+Individual,2,enterprise security and SSO,Personal,1
+Sales team,66,team routing and CRM integration,Business,1
+Other,20,meeting scheduling,Personal,1
+Small business,12,basic scheduling,Business,0
+Sales team,11,team routing and CRM integration,Business,1
+Enterprise,508,basic scheduling,Business,0
+Small business,5,pricing and implementation,Business,1
+Sales team,8,meeting scheduling,Business,0
+Small business,7,team routing and CRM integration,Business,0
+Sales team,62,meeting scheduling,Business,1
+Sales team,26,team routing and CRM integration,Business,0
+Sales team,30,meeting scheduling,Business,1
+Individual,3,pricing and implementation,Personal,1
+Enterprise,564,meeting scheduling,Business,1
+Small business,10,basic scheduling,Business,0
+Small business,13,meeting scheduling,Business,0
+Individual,2,pricing and implementation,Personal,0
+Sales team,18,team routing and CRM integration,Business,1
+Sales team,79,meeting scheduling,Business,1
+Individual,2,team routing and CRM integration,Personal,1
+Sales team,16,meeting scheduling,Business,0
+Small business,8,basic scheduling,Business,0
+Sales team,16,pricing and implementation,Business,1
+Individual,1,enterprise security and SSO,Personal,0
+Sales team,29,basic scheduling,Business,1
+Small business,14,team routing and CRM integration,Business,1
+Other,19,basic scheduling,Personal,1
+Individual,2,enterprise security and SSO,Personal,0
+Small business,4,team routing and CRM integration,Business,1
+Individual,3,enterprise security and SSO,Personal,0
+Other,14,team routing and CRM integration,Personal,1
+Enterprise,1429,team routing and CRM integration,Business,1
+Small business,14,pricing and implementation,Business,1
+Sales team,12,basic scheduling,Business,0
+Enterprise,358,meeting scheduling,Business,0
+Sales team,59,meeting scheduling,Business,0
+Sales team,36,pricing and implementation,Business,0
+Small business,4,enterprise security and SSO,Business,0
+Individual,2,meeting scheduling,Personal,0
+Enterprise,963,basic scheduling,Business,0
+Other,19,basic scheduling,Personal,1
+Sales team,26,team routing and CRM integration,Business,1
+Small business,6,pricing and implementation,Business,0
+Small business,9,basic scheduling,Business,1
+Sales team,63,enterprise security and SSO,Business,1
+Enterprise,973,meeting scheduling,Business,0
+Enterprise,804,meeting scheduling,Business,1
+Enterprise,84,enterprise security and SSO,Business,1
+Sales team,65,basic scheduling,Business,1
+Individual,1,meeting scheduling,Personal,0
+Individual,2,enterprise security and SSO,Personal,0
+Enterprise,1280,basic scheduling,Business,1
+Sales team,11,basic scheduling,Business,0
+Individual,1,meeting scheduling,Personal,0
+Individual,2,pricing and implementation,Personal,0
+Sales team,35,meeting scheduling,Business,0
+Individual,2,meeting scheduling,Personal,0
+Individual,1,enterprise security and SSO,Personal,0
+Sales team,28,enterprise security and SSO,Business,0
+Sales team,24,team routing and CRM integration,Business,0
+Sales team,41,team routing and CRM integration,Business,0
+Small business,5,team routing and CRM integration,Business,0
+Sales team,24,pricing and implementation,Business,1
+Small business,13,pricing and implementation,Business,0
+Small business,9,meeting scheduling,Business,1
+Enterprise,996,enterprise security and SSO,Business,0
+Sales team,40,pricing and implementation,Business,0
+Enterprise,1323,pricing and implementation,Business,0
+Sales team,70,enterprise security and SSO,Business,1
+Sales team,38,pricing and implementation,Business,1
+Individual,2,team routing and CRM integration,Personal,0
+Small business,8,enterprise security and SSO,Business,0
+Small business,11,basic scheduling,Business,0
+Small business,4,team routing and CRM integration,Business,0
+Other,19,enterprise security and SSO,Personal,0
+Small business,11,pricing and implementation,Business,0
+Enterprise,1319,meeting scheduling,Business,0
+Sales team,16,pricing and implementation,Business,0
+Enterprise,1310,pricing and implementation,Business,0
+Sales team,22,enterprise security and SSO,Business,1
+Sales team,44,pricing and implementation,Business,0
+Sales team,25,basic scheduling,Business,0
+Small business,2,team routing and CRM integration,Business,1
+Sales team,30,team routing and CRM integration,Business,0
+Small business,9,enterprise security and SSO,Business,0
+Individual,2,basic scheduling,Personal,0
+Sales team,46,basic scheduling,Business,1
+Individual,2,team routing and CRM integration,Personal,0
+Other,14,meeting scheduling,Personal,0
+Other,2,team routing and CRM integration,Personal,0
+Other,23,enterprise security and SSO,Personal,0
+Small business,6,basic scheduling,Business,1
+Individual,1,pricing and implementation,Personal,0
+Other,6,team routing and CRM integration,Personal,1
+Small business,14,team routing and CRM integration,Business,1
+Other,9,enterprise security and SSO,Personal,0
+Other,22,basic scheduling,Personal,0
+Enterprise,430,basic scheduling,Business,0
+Small business,9,team routing and CRM integration,Business,1
+Small business,8,basic scheduling,Business,0
+Enterprise,1157,basic scheduling,Business,0
+Small business,3,team routing and CRM integration,Business,0
+Individual,3,meeting scheduling,Personal,0
+Sales team,74,enterprise security and SSO,Business,1
+Other,17,enterprise security and SSO,Personal,1
+Sales team,32,team routing and CRM integration,Business,0
+Sales team,70,meeting scheduling,Business,1
+Individual,3,team routing and CRM integration,Personal,1
+Sales team,9,basic scheduling,Business,0
+Other,1,pricing and implementation,Personal,0
+Individual,1,basic scheduling,Personal,0
+Sales team,27,team routing and CRM integration,Business,0
+Enterprise,1376,enterprise security and SSO,Business,1
+Enterprise,336,meeting scheduling,Business,1
+Sales team,15,enterprise security and SSO,Business,0
+Sales team,14,pricing and implementation,Business,1
+Small business,4,meeting scheduling,Business,0
+Small business,7,basic scheduling,Business,0
+Enterprise,319,team routing and CRM integration,Business,0
+Enterprise,641,team routing and CRM integration,Business,1
+Enterprise,893,team routing and CRM integration,Business,0
+Other,9,team routing and CRM integration,Personal,0
+Sales team,5,meeting scheduling,Business,0
+Sales team,9,pricing and implementation,Business,0
+Enterprise,1349,pricing and implementation,Business,1
+Sales team,12,team routing and CRM integration,Business,0
+Sales team,47,meeting scheduling,Business,0
+Enterprise,1021,meeting scheduling,Business,1
+Enterprise,562,meeting scheduling,Business,1
+Small business,10,basic scheduling,Business,1
+Small business,7,pricing and implementation,Business,1
+Individual,1,basic scheduling,Personal,0
+Sales team,41,team routing and CRM integration,Business,0
+Individual,3,basic scheduling,Personal,1
+Sales team,41,pricing and implementation,Business,1
+Sales team,53,pricing and implementation,Business,1
+Small business,2,basic scheduling,Business,0
+Sales team,48,team routing and CRM integration,Business,0
+Individual,3,enterprise security and SSO,Personal,0
+Individual,3,team routing and CRM integration,Personal,0
+Enterprise,669,basic scheduling,Business,0
+Small business,12,team routing and CRM integration,Business,0
+Individual,1,pricing and implementation,Personal,0
+Sales team,24,basic scheduling,Business,1
+Enterprise,383,basic scheduling,Business,0
+Small business,3,team routing and CRM integration,Business,0
+Sales team,77,meeting scheduling,Business,1
+Individual,3,pricing and implementation,Personal,0
+Individual,1,pricing and implementation,Personal,0
+Sales team,24,team routing and CRM integration,Business,0
+Sales team,30,enterprise security and SSO,Business,1
+Sales team,33,basic scheduling,Business,1
+Sales team,5,pricing and implementation,Business,0
+Other,23,meeting scheduling,Personal,0
+Sales team,39,pricing and implementation,Business,0
+Small business,7,meeting scheduling,Business,0
+Enterprise,534,pricing and implementation,Business,0
+Small business,6,basic scheduling,Business,1
+Sales team,63,meeting scheduling,Business,0
+Individual,1,basic scheduling,Personal,0
+Individual,1,enterprise security and SSO,Personal,0
+Other,17,basic scheduling,Personal,0
+Enterprise,740,basic scheduling,Business,0
+Sales team,16,team routing and CRM integration,Business,1
+Small business,11,team routing and CRM integration,Business,0
+Individual,1,enterprise security and SSO,Personal,0
+Individual,2,enterprise security and SSO,Personal,0
+Small business,9,basic scheduling,Business,0
+Sales team,47,basic scheduling,Business,0
+Sales team,54,enterprise security and SSO,Business,0
+Sales team,33,team routing and CRM integration,Business,0
+Small business,10,pricing and implementation,Business,0
+Other,7,pricing and implementation,Personal,0
+Enterprise,1296,meeting scheduling,Business,0
+Sales team,60,pricing and implementation,Business,0
+Sales team,47,team routing and CRM integration,Business,1
+Small business,3,pricing and implementation,Business,0
+Small business,8,team routing and CRM integration,Business,0
+Small business,13,team routing and CRM integration,Business,0
+Enterprise,1367,pricing and implementation,Business,1
+Individual,3,enterprise security and SSO,Personal,0
+Individual,2,pricing and implementation,Personal,0
+Individual,1,meeting scheduling,Personal,0
+Individual,2,meeting scheduling,Personal,0
+Enterprise,795,meeting scheduling,Business,1
+Sales team,12,team routing and CRM integration,Business,0
+Sales team,5,team routing and CRM integration,Business,0
+Individual,3,enterprise security and SSO,Personal,1
+Sales team,12,team routing and CRM integration,Business,0
+Sales team,33,pricing and implementation,Business,1
+Individual,2,pricing and implementation,Personal,0
+Sales team,9,pricing and implementation,Business,0
+Small business,7,team routing and CRM integration,Business,1
+Sales team,51,basic scheduling,Business,0
+Sales team,38,team routing and CRM integration,Business,0
+Individual,1,basic scheduling,Personal,0
+Small business,8,meeting scheduling,Business,0
+Sales team,47,team routing and CRM integration,Business,1
+Sales team,78,basic scheduling,Business,1
+Enterprise,1487,basic scheduling,Business,0
+Sales team,21,pricing and implementation,Business,0
+Individual,2,pricing and implementation,Personal,0
+Individual,3,team routing and CRM integration,Personal,0
+Sales team,76,basic scheduling,Business,1
+Individual,1,team routing and CRM integration,Personal,0
+Sales team,50,team routing and CRM integration,Business,0
+Other,4,pricing and implementation,Personal,1
+Sales team,37,pricing and implementation,Business,0
+Small business,2,team routing and CRM integration,Business,0
+Sales team,23,team routing and CRM integration,Business,0
+Sales team,35,meeting scheduling,Business,0
+Sales team,18,enterprise security and SSO,Business,1
+Other,21,pricing and implementation,Personal,0
+Small business,6,basic scheduling,Business,0
+Other,9,enterprise security and SSO,Personal,0
+Other,26,basic scheduling,Personal,0
+Small business,13,enterprise security and SSO,Business,0
+Individual,2,meeting scheduling,Personal,1
+Individual,2,team routing and CRM integration,Personal,0
+Individual,2,basic scheduling,Personal,0
+Individual,3,basic scheduling,Personal,1
+Sales team,77,team routing and CRM integration,Business,1
+Individual,1,basic scheduling,Personal,0
+Small business,10,basic scheduling,Business,0
+Enterprise,1162,pricing and implementation,Business,1
+Individual,1,enterprise security and SSO,Personal,1
+Enterprise,634,team routing and CRM integration,Business,1
+Small business,6,meeting scheduling,Business,0
+Individual,1,basic scheduling,Personal,0
+Sales team,35,meeting scheduling,Business,0
+Sales team,79,team routing and CRM integration,Business,1
+Enterprise,1397,meeting scheduling,Business,1
+Enterprise,1454,pricing and implementation,Business,1
+Enterprise,1175,meeting scheduling,Business,1
+Small business,5,meeting scheduling,Business,0
+Individual,2,team routing and CRM integration,Personal,1
+Enterprise,68,meeting scheduling,Business,0
+Enterprise,446,team routing and CRM integration,Business,1
+Other,9,team routing and CRM integration,Personal,0
+Small business,8,team routing and CRM integration,Business,0
+Small business,4,enterprise security and SSO,Business,0
+Enterprise,1438,basic scheduling,Business,1
+Small business,12,enterprise security and SSO,Business,1
+Other,1,enterprise security and SSO,Personal,1
+Enterprise,1417,pricing and implementation,Business,1
+Small business,7,meeting scheduling,Business,0
+Enterprise,504,enterprise security and SSO,Business,1
+Enterprise,774,team routing and CRM integration,Business,1
+Individual,3,team routing and CRM integration,Personal,1
+Other,1,basic scheduling,Personal,0
+Sales team,75,basic scheduling,Business,1
+Enterprise,192,team routing and CRM integration,Business,1
+Small business,6,team routing and CRM integration,Business,0
+Enterprise,877,meeting scheduling,Business,0
+Small business,14,enterprise security and SSO,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Other,1,enterprise security and SSO,Personal,1
+Individual,1,basic scheduling,Personal,0
+Small business,2,enterprise security and SSO,Business,0
+Other,3,pricing and implementation,Personal,0
+Other,12,enterprise security and SSO,Personal,0
+Sales team,15,team routing and CRM integration,Business,1
+Sales team,76,meeting scheduling,Business,0
+Sales team,78,meeting scheduling,Business,1
+Small business,3,pricing and implementation,Business,0
+Small business,10,enterprise security and SSO,Business,0
+Sales team,7,pricing and implementation,Business,1
+Enterprise,134,team routing and CRM integration,Business,1
+Enterprise,377,team routing and CRM integration,Business,1
+Enterprise,865,basic scheduling,Business,0
+Individual,2,enterprise security and SSO,Personal,0
+Sales team,74,enterprise security and SSO,Business,0
+Individual,1,team routing and CRM integration,Personal,1
+Sales team,30,meeting scheduling,Business,1
+Sales team,29,meeting scheduling,Business,1
+Enterprise,61,pricing and implementation,Business,0
+Small business,6,enterprise security and SSO,Business,0
+Individual,2,meeting scheduling,Personal,0
+Individual,1,basic scheduling,Personal,0
+Enterprise,1024,pricing and implementation,Business,0
+Sales team,48,basic scheduling,Business,0
+Individual,3,pricing and implementation,Personal,0
+Individual,3,team routing and CRM integration,Personal,1
+Sales team,52,meeting scheduling,Business,1
+Individual,3,meeting scheduling,Personal,1
+Enterprise,1399,basic scheduling,Business,1
+Sales team,50,enterprise security and SSO,Business,0
+Individual,2,meeting scheduling,Personal,0
+Individual,3,enterprise security and SSO,Personal,0
+Other,11,meeting scheduling,Personal,0
+Small business,14,enterprise security and SSO,Business,0
+Small business,6,team routing and CRM integration,Business,0
+Enterprise,456,team routing and CRM integration,Business,1
+Other,11,team routing and CRM integration,Personal,0
+Other,23,pricing and implementation,Personal,0
+Enterprise,385,team routing and CRM integration,Business,1
+Small business,6,enterprise security and SSO,Business,0
+Individual,3,enterprise security and SSO,Personal,1
+Enterprise,842,enterprise security and SSO,Business,1
+Sales team,40,meeting scheduling,Business,0
+Small business,12,meeting scheduling,Business,1
+Other,19,team routing and CRM integration,Personal,0
+Individual,3,meeting scheduling,Personal,0
+Sales team,72,pricing and implementation,Business,1
+Individual,1,enterprise security and SSO,Personal,0
+Sales team,17,meeting scheduling,Business,0
+Individual,2,team routing and CRM integration,Personal,1
+Individual,3,basic scheduling,Personal,0
+Individual,2,meeting scheduling,Personal,0
+Sales team,72,team routing and CRM integration,Business,0
+Enterprise,1057,meeting scheduling,Business,1
+Sales team,56,meeting scheduling,Business,0
+Other,14,basic scheduling,Personal,0
+Small business,12,meeting scheduling,Business,0
+Small business,14,enterprise security and SSO,Business,0
+Enterprise,800,enterprise security and SSO,Business,1
+Small business,13,pricing and implementation,Business,0
+Other,3,meeting scheduling,Personal,0
+Individual,2,basic scheduling,Personal,0
+Other,4,enterprise security and SSO,Personal,0
+Individual,2,pricing and implementation,Personal,0
+Enterprise,51,pricing and implementation,Business,1
+Sales team,53,pricing and implementation,Business,0
+Other,13,basic scheduling,Personal,0
+Individual,2,team routing and CRM integration,Personal,0
+Sales team,79,team routing and CRM integration,Business,1
+Other,7,meeting scheduling,Personal,0
+Sales team,78,team routing and CRM integration,Business,1
+Sales team,43,team routing and CRM integration,Business,1
+Sales team,17,meeting scheduling,Business,0
+Sales team,35,basic scheduling,Business,0
+Sales team,75,meeting scheduling,Business,0
+Sales team,67,pricing and implementation,Business,1
+Other,24,meeting scheduling,Personal,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,11,basic scheduling,Business,0
+Other,29,pricing and implementation,Personal,1
+Enterprise,347,meeting scheduling,Business,0
+Sales team,60,pricing and implementation,Business,1
+Sales team,40,basic scheduling,Business,1
+Small business,5,pricing and implementation,Business,0
+Small business,5,pricing and implementation,Business,1
+Sales team,11,pricing and implementation,Business,0
+Small business,7,pricing and implementation,Business,0
+Sales team,5,meeting scheduling,Business,0
+Individual,1,pricing and implementation,Personal,0
+Other,10,basic scheduling,Personal,0
+Other,15,enterprise security and SSO,Personal,1
+Sales team,17,basic scheduling,Business,0
+Sales team,26,team routing and CRM integration,Business,0
+Small business,7,team routing and CRM integration,Business,0
+Enterprise,1350,basic scheduling,Business,1
+Sales team,13,team routing and CRM integration,Business,0
+Individual,2,basic scheduling,Personal,0
+Other,9,meeting scheduling,Personal,0
+Enterprise,59,meeting scheduling,Business,1
+Other,24,basic scheduling,Personal,0
+Sales team,46,meeting scheduling,Business,1
+Sales team,76,enterprise security and SSO,Business,1
+Small business,9,team routing and CRM integration,Business,0
+Other,16,basic scheduling,Personal,1
+Enterprise,1122,enterprise security and SSO,Business,1
+Individual,2,pricing and implementation,Personal,0
+Individual,3,pricing and implementation,Personal,1
+Small business,6,basic scheduling,Business,1
+Enterprise,99,basic scheduling,Business,1
+Other,24,team routing and CRM integration,Personal,0
+Individual,3,team routing and CRM integration,Personal,1
+Sales team,64,team routing and CRM integration,Business,1
+Small business,8,team routing and CRM integration,Business,1
+Other,10,meeting scheduling,Personal,0
+Enterprise,906,meeting scheduling,Business,1
+Enterprise,195,team routing and CRM integration,Business,1
+Sales team,23,meeting scheduling,Business,0
+Small business,5,team routing and CRM integration,Business,0
+Small business,11,enterprise security and SSO,Business,0
+Individual,1,team routing and CRM integration,Personal,1
+Enterprise,291,pricing and implementation,Business,1
+Enterprise,630,meeting scheduling,Business,1
+Other,15,pricing and implementation,Personal,1
+Other,17,team routing and CRM integration,Personal,0
+Sales team,37,pricing and implementation,Business,0
+Enterprise,680,basic scheduling,Business,1
+Other,21,meeting scheduling,Personal,0
+Enterprise,711,enterprise security and SSO,Business,1
+Small business,6,enterprise security and SSO,Business,0
+Sales team,19,enterprise security and SSO,Business,0
+Individual,3,pricing and implementation,Personal,0
+Other,28,basic scheduling,Personal,0
+Sales team,75,pricing and implementation,Business,1
+Small business,12,team routing and CRM integration,Business,0
+Sales team,14,pricing and implementation,Business,1
+Sales team,77,meeting scheduling,Business,0
+Small business,14,meeting scheduling,Business,0
+Individual,1,enterprise security and SSO,Personal,0
+Sales team,61,enterprise security and SSO,Business,1
+Sales team,29,basic scheduling,Business,0
+Enterprise,819,pricing and implementation,Business,1
+Sales team,68,team routing and CRM integration,Business,1
+Enterprise,312,enterprise security and SSO,Business,0
+Sales team,22,team routing and CRM integration,Business,1
+Sales team,71,basic scheduling,Business,0
+Enterprise,1447,pricing and implementation,Business,1
+Small business,14,basic scheduling,Business,0
+Individual,3,pricing and implementation,Personal,1
+Individual,1,team routing and CRM integration,Personal,0
+Enterprise,508,basic scheduling,Business,1
+Sales team,28,enterprise security and SSO,Business,1
+Sales team,64,basic scheduling,Business,1
+Small business,4,team routing and CRM integration,Business,1
+Individual,2,pricing and implementation,Personal,0
+Individual,2,basic scheduling,Personal,0
+Small business,11,meeting scheduling,Business,0
+Sales team,36,basic scheduling,Business,1
+Small business,8,team routing and CRM integration,Business,0
+Sales team,40,pricing and implementation,Business,1
+Other,8,team routing and CRM integration,Personal,0
+Small business,6,basic scheduling,Business,0
+Sales team,40,team routing and CRM integration,Business,0
+Enterprise,122,team routing and CRM integration,Business,0
+Small business,9,meeting scheduling,Business,0
+Sales team,74,team routing and CRM integration,Business,0
+Enterprise,474,pricing and implementation,Business,1
+Other,7,meeting scheduling,Personal,0
+Individual,1,team routing and CRM integration,Personal,0
+Other,17,meeting scheduling,Personal,0
+Sales team,64,team routing and CRM integration,Business,1
+Small business,3,meeting scheduling,Business,0
+Sales team,64,basic scheduling,Business,1
+Other,5,pricing and implementation,Personal,0
+Sales team,48,enterprise security and SSO,Business,0
+Small business,12,team routing and CRM integration,Business,1
+Sales team,36,pricing and implementation,Business,1
+Small business,6,pricing and implementation,Business,0
+Individual,2,basic scheduling,Personal,1
+Individual,2,basic scheduling,Personal,0
+Individual,3,pricing and implementation,Personal,1
+Individual,2,pricing and implementation,Personal,1
+Individual,1,meeting scheduling,Personal,0
+Sales team,62,pricing and implementation,Business,0
+Small business,4,meeting scheduling,Business,1
+Small business,7,pricing and implementation,Business,0
+Enterprise,1203,team routing and CRM integration,Business,1
+Sales team,48,basic scheduling,Business,0
+Sales team,6,pricing and implementation,Business,0
+Individual,2,pricing and implementation,Personal,0
+Small business,2,basic scheduling,Business,0
+Individual,3,team routing and CRM integration,Personal,1
+Individual,2,meeting scheduling,Personal,0
+Small business,8,enterprise security and SSO,Business,0
+Individual,2,team routing and CRM integration,Personal,0
+Individual,2,enterprise security and SSO,Personal,0
+Individual,2,team routing and CRM integration,Personal,0
+Sales team,40,team routing and CRM integration,Business,0
+Small business,6,team routing and CRM integration,Business,1
+Small business,14,basic scheduling,Business,0
+Sales team,35,pricing and implementation,Business,0
+Sales team,51,team routing and CRM integration,Business,0
+Individual,1,meeting scheduling,Personal,0
+Enterprise,360,meeting scheduling,Business,0
+Sales team,66,team routing and CRM integration,Business,1
+Individual,2,pricing and implementation,Personal,1
+Enterprise,682,enterprise security and SSO,Business,0
+Other,23,meeting scheduling,Personal,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,13,pricing and implementation,Business,0
+Enterprise,1029,pricing and implementation,Business,1
+Enterprise,564,team routing and CRM integration,Business,1
+Small business,14,basic scheduling,Business,0
+Small business,8,pricing and implementation,Business,0
+Small business,13,pricing and implementation,Business,0
+Sales team,9,team routing and CRM integration,Business,1
+Sales team,69,pricing and implementation,Business,1
+Small business,10,team routing and CRM integration,Business,0
+Sales team,34,pricing and implementation,Business,1
+Enterprise,198,basic scheduling,Business,1
+Individual,2,meeting scheduling,Personal,0
+Small business,7,team routing and CRM integration,Business,0
+Sales team,76,team routing and CRM integration,Business,0
+Enterprise,849,basic scheduling,Business,1
+Sales team,37,basic scheduling,Business,0
+Sales team,20,enterprise security and SSO,Business,1
+Individual,2,team routing and CRM integration,Personal,0
+Sales team,18,meeting scheduling,Business,1
+Sales team,40,basic scheduling,Business,1
+Small business,2,team routing and CRM integration,Business,0
+Small business,8,team routing and CRM integration,Business,0
+Small business,3,basic scheduling,Business,0
+Individual,1,basic scheduling,Personal,1
+Small business,3,team routing and CRM integration,Business,0
+Small business,10,enterprise security and SSO,Business,0
+Small business,6,team routing and CRM integration,Business,0
+Individual,2,enterprise security and SSO,Personal,0
+Enterprise,810,enterprise security and SSO,Business,1
+Sales team,77,basic scheduling,Business,1
+Sales team,69,enterprise security and SSO,Business,0
+Enterprise,884,meeting scheduling,Business,0
+Sales team,56,enterprise security and SSO,Business,1
+Individual,2,pricing and implementation,Personal,1
+Sales team,27,team routing and CRM integration,Business,1
+Sales team,30,pricing and implementation,Business,1
+Enterprise,1269,pricing and implementation,Business,0
+Sales team,59,enterprise security and SSO,Business,0
+Individual,2,meeting scheduling,Personal,0
+Small business,4,basic scheduling,Business,0
+Small business,7,basic scheduling,Business,0
+Sales team,47,pricing and implementation,Business,1
+Sales team,19,meeting scheduling,Business,1
+Small business,7,basic scheduling,Business,0
+Other,28,team routing and CRM integration,Personal,0
+Sales team,16,basic scheduling,Business,0
+Small business,2,team routing and CRM integration,Business,0
+Individual,2,pricing and implementation,Personal,0
+Individual,2,enterprise security and SSO,Personal,0
+Small business,3,team routing and CRM integration,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,4,basic scheduling,Business,0
+Small business,9,team routing and CRM integration,Business,0
+Individual,2,pricing and implementation,Personal,1
+Enterprise,183,meeting scheduling,Business,1
+Individual,3,meeting scheduling,Personal,0
+Sales team,11,basic scheduling,Business,0
+Small business,5,meeting scheduling,Business,1
+Other,14,pricing and implementation,Personal,0
+Individual,1,pricing and implementation,Personal,0
+Small business,6,enterprise security and SSO,Business,0
+Other,3,team routing and CRM integration,Personal,0
+Enterprise,627,team routing and CRM integration,Business,1
+Enterprise,908,basic scheduling,Business,1
+Small business,3,team routing and CRM integration,Business,0
+Individual,3,team routing and CRM integration,Personal,0
+Sales team,24,enterprise security and SSO,Business,0
+Other,18,pricing and implementation,Personal,0
+Sales team,14,enterprise security and SSO,Business,1
+Sales team,29,basic scheduling,Business,0
+Small business,3,meeting scheduling,Business,1
+Enterprise,842,meeting scheduling,Business,1
+Small business,14,pricing and implementation,Business,0
+Small business,7,meeting scheduling,Business,0
+Small business,2,enterprise security and SSO,Business,1
+Sales team,40,meeting scheduling,Business,0
+Small business,2,basic scheduling,Business,0
+Individual,2,team routing and CRM integration,Personal,0
+Sales team,58,team routing and CRM integration,Business,1
+Small business,14,basic scheduling,Business,0
+Sales team,56,basic scheduling,Business,1
+Individual,3,pricing and implementation,Personal,0
+Sales team,45,pricing and implementation,Business,1
+Sales team,10,enterprise security and SSO,Business,0
+Individual,1,basic scheduling,Personal,0
+Small business,14,meeting scheduling,Business,1
+Individual,1,pricing and implementation,Personal,0
+Individual,2,team routing and CRM integration,Personal,0
+Other,8,pricing and implementation,Personal,0
+Small business,6,team routing and CRM integration,Business,1
+Enterprise,1043,team routing and CRM integration,Business,0
+Small business,5,meeting scheduling,Business,1
+Sales team,29,team routing and CRM integration,Business,1
+Enterprise,1152,enterprise security and SSO,Business,1
+Sales team,72,meeting scheduling,Business,0
+Sales team,49,pricing and implementation,Business,1
+Small business,13,basic scheduling,Business,0
+Small business,13,basic scheduling,Business,0
+Other,28,basic scheduling,Personal,0
+Enterprise,592,pricing and implementation,Business,1
+Other,14,enterprise security and SSO,Personal,0
+Individual,2,basic scheduling,Personal,0
+Enterprise,1038,meeting scheduling,Business,1
+Other,28,enterprise security and SSO,Personal,1
+Small business,7,team routing and CRM integration,Business,0
+Individual,1,enterprise security and SSO,Personal,0
+Enterprise,92,pricing and implementation,Business,1
+Sales team,6,basic scheduling,Business,0
+Enterprise,1133,team routing and CRM integration,Business,1
+Individual,3,meeting scheduling,Personal,0
+Enterprise,516,enterprise security and SSO,Business,1
+Small business,4,enterprise security and SSO,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Individual,3,basic scheduling,Personal,0
+Enterprise,827,basic scheduling,Business,0
+Sales team,6,enterprise security and SSO,Business,0
+Sales team,15,team routing and CRM integration,Business,1
+Small business,3,basic scheduling,Business,0
+Enterprise,1326,meeting scheduling,Business,0
+Small business,9,meeting scheduling,Business,0
+Enterprise,506,pricing and implementation,Business,0
+Sales team,13,meeting scheduling,Business,0
+Small business,4,team routing and CRM integration,Business,0
+Sales team,25,meeting scheduling,Business,1
+Small business,10,basic scheduling,Business,0
+Enterprise,1229,meeting scheduling,Business,0
+Sales team,66,meeting scheduling,Business,1
+Small business,4,pricing and implementation,Business,0
+Enterprise,312,meeting scheduling,Business,1
+Small business,13,enterprise security and SSO,Business,0
+Sales team,8,team routing and CRM integration,Business,0
+Other,4,team routing and CRM integration,Personal,0
+Sales team,44,enterprise security and SSO,Business,1
+Individual,1,basic scheduling,Personal,0
+Other,5,pricing and implementation,Personal,0
+Sales team,56,meeting scheduling,Business,1
+Small business,14,basic scheduling,Business,0
+Individual,2,pricing and implementation,Personal,0
+Enterprise,1304,meeting scheduling,Business,1
+Sales team,54,meeting scheduling,Business,1
+Sales team,67,meeting scheduling,Business,0
+Enterprise,817,enterprise security and SSO,Business,1
+Enterprise,532,meeting scheduling,Business,0
+Individual,3,pricing and implementation,Personal,1
+Small business,12,basic scheduling,Business,0
+Small business,13,enterprise security and SSO,Business,0
+Enterprise,1031,pricing and implementation,Business,1
+Individual,2,team routing and CRM integration,Personal,1
+Sales team,75,pricing and implementation,Business,1
+Enterprise,647,pricing and implementation,Business,0
+Enterprise,559,basic scheduling,Business,1
+Small business,8,enterprise security and SSO,Business,1
+Enterprise,435,pricing and implementation,Business,1
+Individual,2,enterprise security and SSO,Personal,0
+Enterprise,454,basic scheduling,Business,1
+Individual,2,basic scheduling,Personal,0
+Small business,7,team routing and CRM integration,Business,0
+Enterprise,710,meeting scheduling,Business,1
+Individual,2,team routing and CRM integration,Personal,0
+Small business,8,pricing and implementation,Business,1
+Sales team,62,team routing and CRM integration,Business,1
+Sales team,43,team routing and CRM integration,Business,1
+Sales team,9,meeting scheduling,Business,0
+Sales team,69,pricing and implementation,Business,1
+Sales team,17,basic scheduling,Business,1
+Small business,6,team routing and CRM integration,Business,0
+Small business,11,basic scheduling,Business,0
+Small business,3,enterprise security and SSO,Business,0
+Other,13,pricing and implementation,Personal,1
+Sales team,57,basic scheduling,Business,0
+Small business,3,team routing and CRM integration,Business,0
+Sales team,49,team routing and CRM integration,Business,0
+Other,4,meeting scheduling,Personal,1
+Individual,1,meeting scheduling,Personal,0
+Sales team,64,basic scheduling,Business,0
+Sales team,15,pricing and implementation,Business,0
+Sales team,67,team routing and CRM integration,Business,1
+Individual,1,team routing and CRM integration,Personal,0
+Enterprise,357,pricing and implementation,Business,1
+Other,23,meeting scheduling,Personal,0
+Sales team,30,meeting scheduling,Business,0
+Sales team,72,enterprise security and SSO,Business,0
+Other,2,team routing and CRM integration,Personal,0
+Sales team,56,pricing and implementation,Business,0
+Individual,2,team routing and CRM integration,Personal,0
+Sales team,56,enterprise security and SSO,Business,0
+Sales team,33,team routing and CRM integration,Business,0
+Small business,7,pricing and implementation,Business,0
+Enterprise,603,team routing and CRM integration,Business,1
+Other,21,basic scheduling,Personal,0
+Other,10,meeting scheduling,Personal,0
+Sales team,17,basic scheduling,Business,0
+Individual,1,enterprise security and SSO,Personal,0
+Other,9,team routing and CRM integration,Personal,0
+Enterprise,241,basic scheduling,Business,1
+Individual,1,basic scheduling,Personal,1
+Other,24,basic scheduling,Personal,0
+Enterprise,442,meeting scheduling,Business,0
+Sales team,45,team routing and CRM integration,Business,1
+Sales team,5,meeting scheduling,Business,0
+Small business,3,enterprise security and SSO,Business,0
+Individual,1,team routing and CRM integration,Personal,1
+Small business,2,enterprise security and SSO,Business,0
+Enterprise,1083,enterprise security and SSO,Business,0
+Individual,2,pricing and implementation,Personal,0
+Small business,11,team routing and CRM integration,Business,0
+Small business,13,team routing and CRM integration,Business,0
+Sales team,25,meeting scheduling,Business,1
+Other,28,meeting scheduling,Personal,1
+Small business,12,meeting scheduling,Business,1
+Small business,8,team routing and CRM integration,Business,0
+Enterprise,851,pricing and implementation,Business,1
+Sales team,12,enterprise security and SSO,Business,0
+Small business,12,enterprise security and SSO,Business,0
+Sales team,76,team routing and CRM integration,Business,0
+Individual,1,enterprise security and SSO,Personal,0
+Individual,3,basic scheduling,Personal,0
+Sales team,21,team routing and CRM integration,Business,0
+Small business,13,meeting scheduling,Business,0
+Other,23,team routing and CRM integration,Personal,1
+Small business,9,basic scheduling,Business,0
+Sales team,49,basic scheduling,Business,1
+Sales team,73,meeting scheduling,Business,0
+Individual,1,enterprise security and SSO,Personal,0
+Sales team,12,team routing and CRM integration,Business,0
+Individual,1,meeting scheduling,Personal,1
+Other,8,meeting scheduling,Personal,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,8,pricing and implementation,Business,0
+Individual,3,pricing and implementation,Personal,0
+Other,1,pricing and implementation,Personal,0
+Sales team,55,basic scheduling,Business,1
+Sales team,28,meeting scheduling,Business,0
+Individual,3,enterprise security and SSO,Personal,0
+Enterprise,713,team routing and CRM integration,Business,1
+Small business,2,team routing and CRM integration,Business,0
+Enterprise,197,basic scheduling,Business,1
+Small business,6,basic scheduling,Business,0
+Small business,9,pricing and implementation,Business,1
+Individual,2,basic scheduling,Personal,0
+Sales team,35,team routing and CRM integration,Business,0
+Sales team,15,enterprise security and SSO,Business,0
+Individual,3,basic scheduling,Personal,0
+Enterprise,1284,meeting scheduling,Business,0
+Sales team,11,team routing and CRM integration,Business,0
+Sales team,32,team routing and CRM integration,Business,0
+Sales team,55,team routing and CRM integration,Business,1
+Small business,12,team routing and CRM integration,Business,1
+Sales team,62,basic scheduling,Business,0
+Individual,1,pricing and implementation,Personal,0
+Small business,6,meeting scheduling,Business,0
+Enterprise,399,team routing and CRM integration,Business,0
+Other,22,pricing and implementation,Personal,1
+Small business,9,pricing and implementation,Business,1
+Small business,11,meeting scheduling,Business,1
+Sales team,42,team routing and CRM integration,Business,1
+Small business,13,team routing and CRM integration,Business,1
+Individual,1,team routing and CRM integration,Personal,0
+Individual,3,pricing and implementation,Personal,0
+Sales team,12,meeting scheduling,Business,0
+Sales team,29,basic scheduling,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,3,meeting scheduling,Business,0
+Small business,3,meeting scheduling,Business,0
+Sales team,71,meeting scheduling,Business,0
+Individual,1,pricing and implementation,Personal,0
+Individual,2,team routing and CRM integration,Personal,0
+Enterprise,885,enterprise security and SSO,Business,1
+Individual,2,pricing and implementation,Personal,0
+Sales team,45,basic scheduling,Business,0
+Small business,10,enterprise security and SSO,Business,1
+Individual,2,pricing and implementation,Personal,0
+Small business,8,basic scheduling,Business,0
+Sales team,66,pricing and implementation,Business,1
+Enterprise,816,enterprise security and SSO,Business,1
+Enterprise,419,meeting scheduling,Business,0
+Small business,11,basic scheduling,Business,0
+Sales team,25,team routing and CRM integration,Business,0
+Small business,5,pricing and implementation,Business,0
+Small business,13,team routing and CRM integration,Business,0
+Enterprise,819,pricing and implementation,Business,1
+Individual,2,pricing and implementation,Personal,0
+Individual,1,basic scheduling,Personal,1
+Small business,6,enterprise security and SSO,Business,0
+Individual,3,enterprise security and SSO,Personal,0
+Small business,13,team routing and CRM integration,Business,0
+Sales team,15,meeting scheduling,Business,0
+Small business,11,meeting scheduling,Business,1
+Enterprise,832,pricing and implementation,Business,1
+Enterprise,322,pricing and implementation,Business,0
+Small business,9,enterprise security and SSO,Business,1
+Small business,3,meeting scheduling,Business,0
+Small business,8,pricing and implementation,Business,0
+Sales team,77,pricing and implementation,Business,0
+Small business,10,meeting scheduling,Business,0
+Sales team,63,team routing and CRM integration,Business,0
+Small business,13,meeting scheduling,Business,0
+Sales team,26,basic scheduling,Business,0
+Sales team,34,team routing and CRM integration,Business,1
+Small business,5,team routing and CRM integration,Business,0
+Other,21,meeting scheduling,Personal,0
+Enterprise,1245,meeting scheduling,Business,1
+Individual,3,pricing and implementation,Personal,0
+Enterprise,735,pricing and implementation,Business,1
+Sales team,25,enterprise security and SSO,Business,0
+Enterprise,171,meeting scheduling,Business,0
+Enterprise,1295,enterprise security and SSO,Business,1
+Small business,8,team routing and CRM integration,Business,0
+Individual,3,basic scheduling,Personal,0
+Small business,2,pricing and implementation,Business,0
+Sales team,16,pricing and implementation,Business,0
+Sales team,51,team routing and CRM integration,Business,0
+Small business,3,basic scheduling,Business,0
+Individual,1,meeting scheduling,Personal,1
+Enterprise,1470,basic scheduling,Business,1
+Other,21,pricing and implementation,Personal,0
+Sales team,12,meeting scheduling,Business,0
+Individual,2,team routing and CRM integration,Personal,0
+Small business,9,team routing and CRM integration,Business,1
+Individual,2,pricing and implementation,Personal,0
+Other,7,meeting scheduling,Personal,0
+Individual,3,enterprise security and SSO,Personal,0
+Sales team,79,meeting scheduling,Business,1
+Small business,7,basic scheduling,Business,0
+Sales team,26,enterprise security and SSO,Business,1
+Sales team,26,pricing and implementation,Business,1
+Enterprise,909,meeting scheduling,Business,1
+Small business,14,basic scheduling,Business,0
+Individual,1,meeting scheduling,Personal,0
+Individual,2,enterprise security and SSO,Personal,1
+Other,2,team routing and CRM integration,Personal,0
+Enterprise,590,basic scheduling,Business,1
+Sales team,56,meeting scheduling,Business,0
+Sales team,31,basic scheduling,Business,0
+Sales team,54,team routing and CRM integration,Business,1
+Individual,3,team routing and CRM integration,Personal,1
+Other,15,meeting scheduling,Personal,0
+Small business,4,pricing and implementation,Business,1
+Small business,8,pricing and implementation,Business,0
+Sales team,48,team routing and CRM integration,Business,1
+Individual,1,pricing and implementation,Personal,0
+Individual,2,enterprise security and SSO,Personal,0
+Enterprise,470,meeting scheduling,Business,0
+Individual,1,meeting scheduling,Personal,0
+Sales team,60,basic scheduling,Business,0
+Small business,4,pricing and implementation,Business,1
+Small business,7,basic scheduling,Business,0
+Small business,4,enterprise security and SSO,Business,0
+Small business,8,team routing and CRM integration,Business,0
+Sales team,33,team routing and CRM integration,Business,0
+Small business,8,team routing and CRM integration,Business,1
+Sales team,29,pricing and implementation,Business,0
+Sales team,12,team routing and CRM integration,Business,0
+Sales team,62,pricing and implementation,Business,0
+Other,16,team routing and CRM integration,Personal,1
+Enterprise,178,basic scheduling,Business,0
+Small business,13,pricing and implementation,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,4,team routing and CRM integration,Business,1
+Sales team,69,pricing and implementation,Business,1
+Individual,3,team routing and CRM integration,Personal,0
+Sales team,68,basic scheduling,Business,1
+Sales team,14,team routing and CRM integration,Business,1
+Small business,6,meeting scheduling,Business,0
+Enterprise,351,pricing and implementation,Business,1
+Individual,3,pricing and implementation,Personal,0
+Individual,3,pricing and implementation,Personal,0
+Sales team,31,basic scheduling,Business,1
+Sales team,70,team routing and CRM integration,Business,1
+Sales team,45,pricing and implementation,Business,1
+Sales team,17,basic scheduling,Business,0
+Small business,10,team routing and CRM integration,Business,1
+Enterprise,549,team routing and CRM integration,Business,1
+Enterprise,981,team routing and CRM integration,Business,1
+Sales team,62,meeting scheduling,Business,0
+Small business,7,basic scheduling,Business,0
+Sales team,16,enterprise security and SSO,Business,1
+Small business,2,basic scheduling,Business,0
+Individual,2,meeting scheduling,Personal,1
+Other,14,basic scheduling,Personal,1
+Individual,1,team routing and CRM integration,Personal,1
+Other,2,pricing and implementation,Personal,0
+Sales team,57,pricing and implementation,Business,0
+Small business,10,team routing and CRM integration,Business,0
+Sales team,24,team routing and CRM integration,Business,1
+Enterprise,636,team routing and CRM integration,Business,0
+Enterprise,1064,team routing and CRM integration,Business,0
+Enterprise,1143,team routing and CRM integration,Business,1
+Sales team,60,enterprise security and SSO,Business,0
+Sales team,62,team routing and CRM integration,Business,0
+Enterprise,181,team routing and CRM integration,Business,1
+Small business,14,pricing and implementation,Business,1
+Sales team,8,meeting scheduling,Business,1
+Small business,5,pricing and implementation,Business,1
+Other,10,basic scheduling,Personal,0
+Other,24,basic scheduling,Personal,1
+Individual,2,meeting scheduling,Personal,0
+Sales team,30,team routing and CRM integration,Business,0
+Other,5,basic scheduling,Personal,0
+Small business,7,enterprise security and SSO,Business,0
+Sales team,58,pricing and implementation,Business,0
+Other,8,pricing and implementation,Personal,0
+Individual,3,team routing and CRM integration,Personal,0
+Sales team,25,basic scheduling,Business,0
+Small business,11,meeting scheduling,Business,0
+Other,6,team routing and CRM integration,Personal,0
+Other,14,pricing and implementation,Personal,0
+Other,4,pricing and implementation,Personal,1
+Sales team,64,pricing and implementation,Business,1
+Enterprise,1130,team routing and CRM integration,Business,1
+Enterprise,990,team routing and CRM integration,Business,0
+Small business,5,enterprise security and SSO,Business,0
+Enterprise,322,meeting scheduling,Business,0
+Individual,3,meeting scheduling,Personal,0
+Sales team,75,basic scheduling,Business,0
+Small business,5,basic scheduling,Business,0
+Individual,1,meeting scheduling,Personal,0
+Individual,2,pricing and implementation,Personal,0
+Sales team,7,meeting scheduling,Business,1
+Small business,9,team routing and CRM integration,Business,0
+Sales team,62,enterprise security and SSO,Business,0
+Individual,3,pricing and implementation,Personal,0
+Small business,5,pricing and implementation,Business,1
+Sales team,8,team routing and CRM integration,Business,1
+Enterprise,815,basic scheduling,Business,0
+Small business,9,enterprise security and SSO,Business,0
+Sales team,38,team routing and CRM integration,Business,1
+Enterprise,643,enterprise security and SSO,Business,1
+Sales team,23,meeting scheduling,Business,1
+Small business,13,team routing and CRM integration,Business,0
+Individual,3,meeting scheduling,Personal,0
+Enterprise,1392,basic scheduling,Business,1
+Individual,2,pricing and implementation,Personal,0
+Enterprise,260,meeting scheduling,Business,0
+Sales team,26,basic scheduling,Business,0
+Other,24,basic scheduling,Personal,0
+Enterprise,1182,team routing and CRM integration,Business,1
+Other,12,basic scheduling,Personal,0
+Small business,11,pricing and implementation,Business,1
+Enterprise,1047,meeting scheduling,Business,0
+Small business,6,team routing and CRM integration,Business,0
+Sales team,35,team routing and CRM integration,Business,1
+Sales team,68,team routing and CRM integration,Business,0
+Enterprise,68,pricing and implementation,Business,1
+Other,16,basic scheduling,Personal,0
+Enterprise,789,enterprise security and SSO,Business,1
+Small business,8,pricing and implementation,Business,0
+Small business,2,pricing and implementation,Business,0
+Enterprise,1256,team routing and CRM integration,Business,1
+Small business,2,pricing and implementation,Business,0
+Individual,2,basic scheduling,Personal,0
+Small business,5,basic scheduling,Business,1
+Small business,2,meeting scheduling,Business,0
+Small business,12,pricing and implementation,Business,0
+Small business,13,basic scheduling,Business,0
+Individual,3,team routing and CRM integration,Personal,0
+Individual,3,team routing and CRM integration,Personal,0
+Other,11,team routing and CRM integration,Personal,0
+Small business,10,team routing and CRM integration,Business,0
+Small business,13,basic scheduling,Business,0
+Sales team,49,enterprise security and SSO,Business,1
+Small business,2,pricing and implementation,Business,1
+Other,17,pricing and implementation,Personal,0
+Enterprise,247,pricing and implementation,Business,0
+Individual,3,basic scheduling,Personal,0
+Small business,12,meeting scheduling,Business,0
+Enterprise,448,meeting scheduling,Business,1
+Other,6,meeting scheduling,Personal,0
+Sales team,51,meeting scheduling,Business,0
+Sales team,79,meeting scheduling,Business,0
+Individual,3,enterprise security and SSO,Personal,0
+Other,9,team routing and CRM integration,Personal,0
+Small business,11,pricing and implementation,Business,0
+Other,16,pricing and implementation,Personal,0
+Sales team,73,pricing and implementation,Business,1
+Sales team,65,enterprise security and SSO,Business,0
+Sales team,14,basic scheduling,Business,0
+Small business,3,team routing and CRM integration,Business,0
+Individual,3,meeting scheduling,Personal,0
+Small business,14,enterprise security and SSO,Business,0
+Small business,12,enterprise security and SSO,Business,0
+Enterprise,303,team routing and CRM integration,Business,1
+Small business,7,team routing and CRM integration,Business,1
+Individual,1,meeting scheduling,Personal,0
+Other,6,pricing and implementation,Personal,0
+Enterprise,612,pricing and implementation,Business,1
+Other,21,enterprise security and SSO,Personal,0
+Other,19,pricing and implementation,Personal,0
+Individual,2,team routing and CRM integration,Personal,0
+Small business,4,pricing and implementation,Business,0
+Enterprise,1375,team routing and CRM integration,Business,1
+Sales team,30,enterprise security and SSO,Business,1
+Individual,3,pricing and implementation,Personal,0
+Enterprise,630,meeting scheduling,Business,1
+Small business,14,basic scheduling,Business,0
+Small business,6,meeting scheduling,Business,0
+Sales team,53,team routing and CRM integration,Business,1
+Sales team,25,enterprise security and SSO,Business,0
+Sales team,78,basic scheduling,Business,1
+Individual,1,team routing and CRM integration,Personal,0
+Enterprise,405,enterprise security and SSO,Business,1
+Small business,7,basic scheduling,Business,0
+Individual,2,enterprise security and SSO,Personal,0
+Enterprise,1333,meeting scheduling,Business,1
+Other,7,basic scheduling,Personal,0
+Enterprise,1368,pricing and implementation,Business,1
+Enterprise,1059,team routing and CRM integration,Business,1
+Sales team,39,pricing and implementation,Business,1
+Sales team,5,team routing and CRM integration,Business,0
+Individual,1,basic scheduling,Personal,0
+Small business,5,basic scheduling,Business,0
+Small business,7,basic scheduling,Business,0
+Small business,10,basic scheduling,Business,0
+Sales team,58,pricing and implementation,Business,1
+Sales team,50,meeting scheduling,Business,1
+Individual,1,meeting scheduling,Personal,0
+Small business,5,pricing and implementation,Business,0
+Sales team,28,basic scheduling,Business,0
+Individual,1,team routing and CRM integration,Personal,1
+Enterprise,597,team routing and CRM integration,Business,1
+Sales team,34,team routing and CRM integration,Business,1
+Sales team,28,enterprise security and SSO,Business,0
+Sales team,34,enterprise security and SSO,Business,0
+Enterprise,1415,team routing and CRM integration,Business,1
+Small business,13,team routing and CRM integration,Business,0
+Sales team,11,meeting scheduling,Business,0
+Sales team,39,pricing and implementation,Business,0
+Small business,8,team routing and CRM integration,Business,1
+Enterprise,1293,meeting scheduling,Business,1
+Enterprise,319,meeting scheduling,Business,1
+Sales team,14,team routing and CRM integration,Business,0
+Enterprise,1473,team routing and CRM integration,Business,1
+Enterprise,1255,enterprise security and SSO,Business,1
+Sales team,74,meeting scheduling,Business,0
+Enterprise,890,meeting scheduling,Business,1
+Sales team,49,basic scheduling,Business,1
+Sales team,60,team routing and CRM integration,Business,0
+Sales team,61,enterprise security and SSO,Business,0
+Enterprise,245,enterprise security and SSO,Business,1
+Individual,2,basic scheduling,Personal,0
+Enterprise,1143,meeting scheduling,Business,0
+Enterprise,688,pricing and implementation,Business,1
+Individual,3,meeting scheduling,Personal,1
+Enterprise,721,meeting scheduling,Business,1
+Individual,3,pricing and implementation,Personal,1
+Small business,5,team routing and CRM integration,Business,0
+Enterprise,993,pricing and implementation,Business,1
+Individual,3,basic scheduling,Personal,1
+Enterprise,1499,pricing and implementation,Business,1
+Enterprise,541,basic scheduling,Business,0
+Sales team,18,pricing and implementation,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Small business,6,basic scheduling,Business,1
+Sales team,62,basic scheduling,Business,1
+Other,21,basic scheduling,Personal,0
+Sales team,73,pricing and implementation,Business,0
+Small business,4,pricing and implementation,Business,0
+Sales team,41,enterprise security and SSO,Business,0
+Sales team,53,basic scheduling,Business,0
+Enterprise,420,basic scheduling,Business,0
+Individual,1,basic scheduling,Personal,1
+Enterprise,902,basic scheduling,Business,1
+Sales team,16,meeting scheduling,Business,0
+Other,25,team routing and CRM integration,Personal,0
+Small business,14,team routing and CRM integration,Business,1
+Sales team,45,basic scheduling,Business,0
+Other,1,team routing and CRM integration,Personal,0
+Individual,2,enterprise security and SSO,Personal,0
+Other,21,pricing and implementation,Personal,0
+Sales team,72,team routing and CRM integration,Business,1
+Individual,3,basic scheduling,Personal,0
+Small business,11,team routing and CRM integration,Business,0
+Sales team,75,team routing and CRM integration,Business,1
+Individual,2,team routing and CRM integration,Personal,0
+Sales team,37,meeting scheduling,Business,1
+Small business,2,pricing and implementation,Business,1
+Sales team,28,enterprise security and SSO,Business,0
+Individual,1,team routing and CRM integration,Personal,0
+Enterprise,622,team routing and CRM integration,Business,1
+Other,2,enterprise security and SSO,Personal,1
+Other,28,pricing and implementation,Personal,1
+Enterprise,1003,pricing and implementation,Business,1
+Individual,3,basic scheduling,Personal,0

@@ -1,0 +1,107 @@
+{
+  "business": "Calendly",
+  "prices_included": false,
+  "pricing_policy": "Never guess prices; consult https://calendly.com/pricing/ for current region, billing period, seats and offers.",
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "target": "Individuals with basic scheduling needs",
+      "summary": "Basic individual scheduling.",
+      "features": [
+        "One event type",
+        "One calendar connection",
+        "One-on-one scheduling"
+      ],
+      "signals": [
+        "one event type",
+        "one calendar",
+        "basic scheduling"
+      ]
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "target": "Individuals and small teams needing advanced scheduling",
+      "summary": "Advanced scheduling with multiple event types and automations.",
+      "features": [
+        "Unlimited event types",
+        "Multiple calendar connections",
+        "Group and collective event types",
+        "Automations and reminders"
+      ],
+      "signals": [
+        "multiple event types",
+        "automations",
+        "reminders"
+      ]
+    },
+    {
+      "id": "standard_plus",
+      "name": "Standard Plus",
+      "target": "Individuals needing AI-assisted meeting management",
+      "summary": "Standard capabilities plus AI meeting-management features.",
+      "features": [
+        "Standard capabilities",
+        "AI meeting notetaker capabilities",
+        "AI scheduling assistance"
+      ],
+      "signals": [
+        "meeting recaps",
+        "AI meeting assistance"
+      ]
+    },
+    {
+      "id": "teams",
+      "name": "Teams",
+      "target": "Teams needing coordinated scheduling and lead routing",
+      "summary": "Team scheduling and lead-routing capabilities.",
+      "features": [
+        "Round-robin and team scheduling",
+        "Lead qualification and routing",
+        "Centrally managed event types"
+      ],
+      "signals": [
+        "round robin",
+        "lead routing",
+        "sales team"
+      ]
+    },
+    {
+      "id": "teams_plus",
+      "name": "Teams Plus",
+      "target": "Teams needing lead routing plus AI meeting management",
+      "summary": "Teams capabilities plus AI-assisted meeting management.",
+      "features": [
+        "Teams capabilities",
+        "AI meeting notetaker capabilities",
+        "AI scheduling assistance"
+      ],
+      "signals": [
+        "team routing",
+        "AI meeting assistance"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "target": "Large organizations with advanced security and administration needs",
+      "summary": "Enterprise-level security, administration and support options.",
+      "features": [
+        "Enterprise security options",
+        "Single sign-on and identity provisioning options",
+        "Audit and domain management capabilities"
+      ],
+      "signals": [
+        "SSO",
+        "SCIM",
+        "audit logs",
+        "compliance"
+      ]
+    }
+  ],
+  "sources": [
+    "https://calendly.com/pricing/",
+    "https://calendly.com/help/choose-the-right-calendly-plan.html"
+  ]
+}

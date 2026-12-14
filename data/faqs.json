@@ -1,0 +1,58 @@
+{
+  "faqs": [
+    {
+      "id": "f1",
+      "question": "What is Calendly?",
+      "answer": "Calendly is a scheduling platform that helps people coordinate meetings based on availability.",
+      "tags": [
+        "overview",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "f2",
+      "question": "Which plan fits basic individual scheduling?",
+      "answer": "Free may fit someone who needs one event type and one calendar connection. Confirm requirements first.",
+      "tags": [
+        "free",
+        "individual"
+      ]
+    },
+    {
+      "id": "f3",
+      "question": "Which plan supports team lead routing?",
+      "answer": "Teams is intended for team scheduling and lead-routing workflows. Verify current availability in official documentation.",
+      "tags": [
+        "teams",
+        "routing"
+      ]
+    },
+    {
+      "id": "f4",
+      "question": "How much does Calendly cost?",
+      "answer": "Pricing varies by plan, billing period, seat count, region and offers. Do not guess; consult the official pricing page.",
+      "tags": [
+        "price",
+        "billing"
+      ]
+    },
+    {
+      "id": "f5",
+      "question": "Can the agent promise a discount?",
+      "answer": "No. Discounts must be confirmed by an authorized sales or billing representative.",
+      "tags": [
+        "discount",
+        "policy"
+      ]
+    },
+    {
+      "id": "f6",
+      "question": "What if a customer asks not to be contacted?",
+      "answer": "Record the opt-out immediately and suppress future follow-ups.",
+      "tags": [
+        "consent",
+        "opt-out"
+      ]
+    }
+  ]
+}

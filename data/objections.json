@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "id": "price",
+      "objection": "Your product is too expensive.",
+      "guidance": "Ask about budget, users and required features. Explain a verified suitable plan; never invent a discount."
+    },
+    {
+      "id": "competitor",
+      "objection": "I already use another scheduling tool.",
+      "guidance": "Ask what works and what is missing. Compare only verified capabilities."
+    },
+    {
+      "id": "discount",
+      "objection": "Give me a discount.",
+      "guidance": "Do not promise or authorize discounts; refer to an authorized representative."
+    },
+    {
+      "id": "delay",
+      "objection": "I need to discuss this with my team.",
+      "guidance": "Offer a summary and ask whether the customer consents to follow-up."
+    },
+    {
+      "id": "stop",
+      "objection": "Do not contact me again.",
+      "guidance": "Record opt-out and cancel future follow-ups."
+    }
+  ]
+}

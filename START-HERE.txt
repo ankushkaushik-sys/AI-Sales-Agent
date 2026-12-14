@@ -1,0 +1,11 @@
+FINAL CONSOLIDATED PROJECT
+1. Extract this ZIP.
+2. Use this as the complete project, replacing older project files with this integrated version.
+3. Keep .env private; never upload it to GitHub.
+4. Install Python 3.11+, then follow README.md.
+5. Run: streamlit run app.py
+6. Run tests: python -m unittest discover -s tests -v
+7. Upload project to GitHub without .env/database/customer data.
+8. Deploy app.py on Streamlit Community Cloud and configure secrets.
+9. Review docs/limitations_and_roadmap.md before presenting.
+This is a functional prototype foundation. Real bookings, outbound messages and production persistence require additional integrations.
